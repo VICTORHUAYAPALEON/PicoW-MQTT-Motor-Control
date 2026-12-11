@@ -26,7 +26,7 @@ La Pico W también publica el ciclo de trabajo aplicado en el topic `motor/statu
 
 ## Diagrama de conexiones
 
-![Diagrama de conexiones](docs/02_wiring_diagram.png)
+![Diagrama de conexiones](docs/02_wiring_diagram.PNG)
 
 | Pico W | Pin físico | L298N |
 |---|---:|---|
@@ -42,7 +42,7 @@ El motor se conecta a OUT3 y OUT4. La Pico W se alimenta por USB y el driver med
 - `01_motor_pwm_test.py`: prueba local del motor con ciclos de trabajo de 30 %, 40 % y 50 %.
 - `02_motor_mqtt.py`: conexión WiFi, suscripción MQTT, control PWM a 1 kHz y publicación del estado aplicado.
 
-![Ejecución en Thonny](docs/03_micropython_execution.png)
+![Ejecución en Thonny](docs/03_micropython_execution.PNG)
 
 ## Control desde Node-RED
 
@@ -51,7 +51,7 @@ El motor se conecta a OUT3 y OUT4. La Pico W se alimenta por USB y el driver med
 | `motor/speed` | Comandos de PWM: 0, 30, 40 y 50 |
 | `motor/status` | Ciclo de trabajo aplicado |
 
-![Flujo Node-RED y mensajes MQTT](docs/04_node_red_control.png)
+![Flujo Node-RED y mensajes MQTT](docs/04_node_red_control.PNG)
 
 ## Puesta en marcha
 
@@ -80,9 +80,9 @@ Raspberry Pi Pico W · MicroPython · Thonny · L298N · PWM · WiFi · MQTT · 
 node_red_flow.json
 docs/
     01_prototype.jpg
-    02_wiring_diagram.png
-    03_micropython_execution.png
-    04_node_red_control.png
+    02_wiring_diagram.PNG
+    03_micropython_execution.PNG
+    04_node_red_control.PNG
 README.md
 ```
 
