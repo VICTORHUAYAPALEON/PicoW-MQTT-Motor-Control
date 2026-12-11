@@ -1,0 +1,189 @@
+[
+    {
+        "id": "c538f7c4155cd488",
+        "type": "inject",
+        "z": "b81b8d0a220c8b30",
+        "name": "30% PWM",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "30",
+        "payloadType": "num",
+        "x": 320,
+        "y": 180,
+        "wires": [
+            [
+                "6968dd79a518b920"
+            ]
+        ]
+    },
+    {
+        "id": "5dbd9acd909e9b37",
+        "type": "inject",
+        "z": "b81b8d0a220c8b30",
+        "name": "40% PWM",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "40",
+        "payloadType": "num",
+        "x": 320,
+        "y": 240,
+        "wires": [
+            [
+                "6968dd79a518b920"
+            ]
+        ]
+    },
+    {
+        "id": "af5f3201effd5f9b",
+        "type": "inject",
+        "z": "b81b8d0a220c8b30",
+        "name": "50% PWM",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "50",
+        "payloadType": "num",
+        "x": 320,
+        "y": 300,
+        "wires": [
+            [
+                "6968dd79a518b920"
+            ]
+        ]
+    },
+    {
+        "id": "3658e485e4a8e089",
+        "type": "inject",
+        "z": "b81b8d0a220c8b30",
+        "name": "STOP",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 310,
+        "y": 360,
+        "wires": [
+            [
+                "6968dd79a518b920"
+            ]
+        ]
+    },
+    {
+        "id": "6968dd79a518b920",
+        "type": "mqtt out",
+        "z": "b81b8d0a220c8b30",
+        "name": "Motor Control",
+        "topic": "motor/speed",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "563823f6993260d0",
+        "x": 620,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "694307e93cd762f1",
+        "type": "mqtt in",
+        "z": "b81b8d0a220c8b30",
+        "name": "Motor Status",
+        "topic": "motor/status",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "563823f6993260d0",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 310,
+        "y": 440,
+        "wires": [
+            [
+                "2ce1855371b9afa1"
+            ]
+        ]
+    },
+    {
+        "id": "2ce1855371b9afa1",
+        "type": "debug",
+        "z": "b81b8d0a220c8b30",
+        "name": "debug",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 610,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "563823f6993260d0",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "localhost",
+        "port": "1884",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    }
+]
